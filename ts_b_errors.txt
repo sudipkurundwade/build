@@ -1,0 +1,10 @@
+src/components/dashboard/AddFileModal.tsx(2,8): error TS6133: 'React' is declared but its value is never read.
+src/components/dashboard/AddMemberModal.tsx(2,8): error TS6133: 'React' is declared but its value is never read.
+src/components/dashboard/NewFolderModal.tsx(2,8): error TS6133: 'React' is declared but its value is never read.
+src/components/dashboard/NewNoteModal.tsx(2,8): error TS6133: 'React' is declared but its value is never read.
+src/components/dashboard/NotesSection.tsx(39,14): error TS2304: Cannot find name 'CardFooter'.
+src/components/dashboard/NotesSection.tsx(40,18): error TS2304: Cannot find name 'NewNoteModal'.
+src/components/dashboard/NotesSection.tsx(41,15): error TS2304: Cannot find name 'CardFooter'.
+src/lib/firestore.ts(2,44): error TS6133: 'doc' is declared but its value is never read.
+src/lib/firestore.ts(2,49): error TS6133: 'setDoc' is declared but its value is never read.
+src/lib/firestore.ts(2,93): error TS6133: 'where' is declared but its value is never read.

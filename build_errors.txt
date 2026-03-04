@@ -1,0 +1,3 @@
+src/App.tsx(1,1): error TS6192: All imports in import declaration are unused.
+src/components/animate-ui/components/radix/sheet.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/animate-ui/primitives/radix/checkbox.tsx(5,18): error TS1484: 'SVGMotionProps' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.

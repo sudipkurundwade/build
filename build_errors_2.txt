@@ -1,0 +1,22 @@
+
+> build@0.0.0 build
+> tsc -b && vite build
+
+src/components/app_sidebar.tsx(10,3): error TS6133: 'MessageSquare' is declared but its value is never read.
+src/components/app_sidebar.tsx(20,25): error TS2307: Cannot find module '@/components/nav-main' or its corresponding type declarations.
+src/components/app_sidebar.tsx(21,25): error TS2307: Cannot find module '@/components/nav-user' or its corresponding type declarations.
+src/components/app_sidebar.tsx(30,8): error TS2307: Cannot find module '@/components/ui/sidebar' or its corresponding type declarations.
+src/components/app_sidebar.tsx(32,40): error TS2307: Cannot find module '@/context/LanguageContext' or its corresponding type declarations.
+src/components/app_sidebar.tsx(92,30): error TS7031: Binding element 'user' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(92,36): error TS7031: Binding element 'onLogout' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(92,46): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(92,52): error TS7031: Binding element 'onNavigate' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(96,19): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ super_admin: { title: string; url: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; }[]; regional_admin: { ...; }[]; departmental_admin: { ...; }[]; civic: { ...; }[]; }'.
+src/components/app_sidebar.tsx(98,33): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(98,39): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(100,44): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ "Super Admin Dashboard": string; Reports: string; Notifications: string; Analytics: string; Announcements: string; "Heat Map": string; "My Announcements": string; Profile: string; "Region Dashboard": string; ... 4 more ...; Leaderboard: string; }'.
+src/components/app_sidebar.tsx(115,22): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(115,25): error TS7006: Parameter 'url' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(121,38): error TS7006: Parameter 'l' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(170,36): error TS7006: Parameter 'l' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(200,38): error TS7006: Parameter 'l' implicitly has an 'any' type.

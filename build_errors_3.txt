@@ -1,0 +1,9 @@
+
+> build@0.0.0 build
+> tsc -b && vite build
+
+src/components/app_sidebar.tsx(10,5): error TS6133: 'MessageSquare' is declared but its value is never read.
+src/components/app_sidebar.tsx(97,21): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ super_admin: { title: string; url: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; }[]; regional_admin: { ...; }[]; departmental_admin: { ...; }[]; civic: { ...; }[]; }'.
+src/components/app_sidebar.tsx(99,35): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(99,41): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+src/components/app_sidebar.tsx(101,48): error TS7053: Element implicitly has an 'any' type because expression of type 'any' can't be used to index type '{ "Super Admin Dashboard": string; Reports: string; Notifications: string; Analytics: string; Announcements: string; "Heat Map": string; "My Announcements": string; Profile: string; "Region Dashboard": string; ... 4 more ...; Leaderboard: string; }'.
